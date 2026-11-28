@@ -5,21 +5,18 @@
 
 ## Who we are
 
-Asygma is a London-based technology advisory firm. We act as the board-level Chief Information Officer (CIO), Chief Information Security Officer (CISO) and Chief Technology Officer (CTO) for growing businesses that need senior technology leadership without a full-time hire.
-
-Our aim is simple: your technology should become an investment that compounds, not a cost you put up with.
+Asygma helps businesses put AI to work. We build AI automation that takes on real tasks, help teams adopt it with confidence, and run the infrastructure that keeps it secure and reliable.
 
 ## What we do
 
-- **Strategy.** A technology plan tied to your business goals, owned at board level.
-- **Security.** Cyber risk managed and evidenced, from Cyber Essentials to incident response.
-- **Delivery.** Projects, suppliers and day-to-day IT run to a standard you can see.
-
-We cap the practice at 300 clients so every client gets real attention.
+- **AI automation.** Agents and workflows that take repetitive work off your team.
+- **AI development.** Tools built around your processes and your data.
+- **Support for your AI efforts.** From first pilot to everyday use, with security and governance in place.
+- **Infrastructure for AI.** The cloud, data and network capacity AI depends on, managed and secured.
 
 ## What lives here
 
-This organisation holds the tools and automation we build to run Asygma and serve our clients. Most repositories are private.
+This organisation holds the AI tools and automation we build to run Asygma and serve our clients. Most repositories are private.
 
 ## Get in touch
 
